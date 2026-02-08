@@ -10,8 +10,9 @@ I am an **Aspiring Data Scientist** and **AI Explorer**.
 - 💬 Ask me about **Python, SQL, and Data Visualization**
 
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=dikshanshmishra&show_icons=true&theme=radical" alt="Dikshansh's Github Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshanshmishra&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dikshanshmishra&theme=radical" alt="Dikshansh's Streak" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshanshmishra&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ## 🛠 Tech Stack
